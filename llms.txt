@@ -19,7 +19,7 @@ This page (https://dominiquemakowski.com/) is a signpost: research news, posts a
 
 ## Teaching and consulting
 
-- [Teaching slides](https://github.com/DominiqueMakowski/teaching): Bayesian statistics, interoception and psychophysiology, R and Python programming, GitHub and agentic coding
+- [Teaching slides](https://dominiquemakowski.com/teaching/):Bayesian statistics, interoception and psychophysiology, R and Python programming, GitHub and agentic coding
 - [Workshops and consulting](https://realitybendinglab.com/information/services/): upskilling workshops, expertise on neurophysiological signals, bespoke research software and websites
 
 ## Software
