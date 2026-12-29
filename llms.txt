@@ -16,6 +16,7 @@ This page (https://dominiquemakowski.com/) is a signpost: research news, posts a
 - [Reality Bending Lab](https://realitybendinglab.com/): the lab's team, projects and news
 - [Publications](https://realitybendinglab.com/publications/): list of papers, on the lab website
 - [Curriculum vitae](https://dominiquemakowski.com/CV/): full academic CV
+- [Co-author network](https://dominiquemakowski.com/coauthors/): who Dominique has written papers with, and who among them has written with whom
 
 ## Teaching and consulting
 
