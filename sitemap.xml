@@ -3,9 +3,10 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://dominiquemakowski.com/</loc>
-        <lastmod>2026-10-21</lastmod>
+        <lastmod>2026-12-29</lastmod>
     </url>
     <url><loc>https://dominiquemakowski.com/CV/</loc></url>
+    <url><loc>https://dominiquemakowski.com/coauthors/</loc></url>
     <url><loc>https://dominiquemakowski.com/cogmod/</loc></url>
     <url><loc>https://dominiquemakowski.com/SubjectiveScalesModels.jl/</loc></url>
     <url><loc>https://dominiquemakowski.com/RemotePhysiology/</loc></url>

@@ -8,6 +8,16 @@
     --shadow: rgba(40, 36, 28, 0.28);
     --band: var(--bg);
     --band-alt: #efe9dd;
+    /* Co-author network: the colours of the coauthors repo, chosen there as a set that
+       colour-blind readers can tell apart. Change them there first, and all together. */
+    --net-paris: #0738c8;
+    --net-singapore: #f9770c;
+    --net-sussex: #1b917a;
+    --net-uk: #305d1e;
+    --net-america: #bc63fd;
+    --net-germany: #9b6d23;
+    --net-italy: #9c1772;
+    --net-elsewhere: #a3a39d;
     --serif: ui-serif, "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
     --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
@@ -22,6 +32,14 @@
         --accent: #8cc7a6;
         --shadow: rgba(0, 0, 0, 0.6);
         --band-alt: #202320;
+        --net-paris: #5181f7;
+        --net-singapore: #df3e0c;
+        --net-sussex: #33afaf;
+        --net-uk: #22893e;
+        --net-america: #7324da;
+        --net-germany: #b09b49;
+        --net-italy: #c82299;
+        --net-elsewhere: #5f5f5b;
     }
 }
 
@@ -387,7 +405,119 @@ img.logo {
     line-height: 1.45;
 }
 
+/* Co-author network, drawn by network.js */
+
+.network {
+    position: relative;
+    height: 560px;
+}
+
+.network svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.network line {
+    stroke: var(--muted);
+    stroke-opacity: 0.3;
+}
+
+.network line.mine {
+    stroke-opacity: 0.1;
+}
+
+.network .unknown {
+    fill: var(--fill);
+    stroke: var(--muted);
+    stroke-dasharray: 3 2;
+}
+
+.network line,
+.network circle {
+    transition: opacity 0.15s, stroke-opacity 0.15s;
+}
+
+/* Names keep a halo in the colour of the band, to stay readable over the lines */
+.network text {
+    fill: var(--text);
+    stroke: var(--fill);
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+    paint-order: stroke;
+    pointer-events: none;
+}
+
+.network .me {
+    font-weight: 600;
+}
+
+.network .pointed {
+    font-weight: 700;
+}
+
+.network .off {
+    display: none;
+}
+
+.network .focus circle:not(.on) {
+    opacity: 0.15;
+}
+
+.network .focus line:not(.on) {
+    stroke-opacity: 0.04;
+}
+
+.network .focus line.on {
+    stroke: var(--text);
+    stroke-opacity: 0.55;
+}
+
+.caption {
+    min-height: 1.5em;
+    margin: 12px 0 0;
+    color: var(--muted);
+    font-size: 0.88rem;
+    text-align: center;
+}
+
+.caption strong {
+    color: var(--text);
+    font-weight: 600;
+}
+
+.legend[hidden] {
+    display: none;
+}
+
+.legend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 18px;
+    margin: 10px 0 0;
+    padding: 0;
+    color: var(--muted);
+    font-size: 0.84rem;
+    list-style: none;
+}
+
+.legend li::before {
+    content: "";
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    margin-right: 7px;
+    border-radius: 50%;
+    background: var(--c);
+}
+
 @media (prefers-reduced-motion: reduce) {
+    .network line,
+    .network circle {
+        transition: none;
+    }
+
     .card,
     .card:hover,
     .card:hover .thumb img,
@@ -472,6 +602,15 @@ img.logo {
 
     .band {
         padding: 28px 0 32px;
+    }
+
+    .network {
+        height: 520px;
+    }
+
+    /* Room for two lines, so that the legend stays put when a longer name comes up */
+    .caption {
+        min-height: 3em;
     }
 
     main > section .card {
